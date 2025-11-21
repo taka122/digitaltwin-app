@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  color-scheme: light;
+}
+
+body {
+  color: var(--foreground);
+  background: radial-gradient(circle at 20% 20%, #e0f2fe 0, transparent 28%),
+    radial-gradient(circle at 80% 10%, #feece7 0, transparent 22%),
+    linear-gradient(180deg, #ffffff 0%, #f1f5f9 36%, #e2e8f0 100%);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
